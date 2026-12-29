@@ -1,0 +1,15 @@
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+data/raw/
+data/processed/bedingte_wahrscheinlichkeiten_2022.csv
+results/tables/02_fallwerte.csv
+results/tables/*.xlsx
+results/figures/*.pdf
+results/figures/0[1-5]_*.png
+!results/figures/03_sensitivitaet.png

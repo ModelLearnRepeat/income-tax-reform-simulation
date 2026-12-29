@@ -136,6 +136,10 @@ Das [Startskript](run_analysis.py) führt die Notebooks 02 und 03 aus und prüft
 | [02 · Mikrosimulation](notebooks/02_Deterministische_Mikrosimulation.ipynb) | Modellfälle, Tarifvergleich und drei Zuordnungen der Rechtsformen |
 | [03 · Sensitivitätsanalyse](notebooks/03_Sensitivitaetsanalyse.ipynb) | [972 Szenarien](results/tables/szenarien_powerbi.csv), [Zuordnungsgrenzen für 324 Varianten](results/tables/zuordnungsgrenzen_500.csv) und [Abbildung zum Beteiligungsanteil](results/figures/03_sensitivitaet.png) |
 
+
+[**→ Interaktive Shiny-App öffnen**](https://01a2c346-26da-a484-5df6-7a96f52ffbd1.share.connect.posit.cloud/)
+
+
 <details>
 <summary>Vollständiger Lauf ab dem amtlichen Originalbericht und Hinweise zum Datenexport</summary>
 

@@ -869,9 +869,6 @@
     }
   },
   "files": {
-    ".RData": {
-      "checksum": "0770766ab296a3e4e1e739b788fa0c84"
-    },
     "app.R": {
       "checksum": "f64e44211575db3fe5f06700375494f6"
     },

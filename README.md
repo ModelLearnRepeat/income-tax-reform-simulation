@@ -1,8 +1,16 @@
 # Höherer Grundfreibetrag und Gewerbesteueranrechnung
 
-**Aya Elsayed** · Masterstudium Statistik, Otto-von-Guericke-Universität Magdeburg
+**Autorin:** Aya Elsayed  
+**Akademischer Hintergrund:** Masterstudentin der Statistik
+an der Otto-von-Guericke-Universität Magdeburg
 
-Empirische Vorstudie · Deutschland · Datenjahr 2022 · Tarifjahr 2025
+**Projektstatus:** Eigenständige wissenschaftliche Vorstudie
+
+Deutschland · Datenjahr 2022 · Tarifjahr 2025
+
+Dieses Forschungsprojekt wurde aus eigener Initiative
+und unabhängig von einer institutionellen Beauftragung
+oder universitären Betreuung entwickelt.
 
 [Untersuchungsdesign](#untersuchungsdesign) · [Ergebnisse](#ergebnisse) · [Forschungsbedarf](#forschungsbedarf) · [Reproduktion](#reproduktion)
 
